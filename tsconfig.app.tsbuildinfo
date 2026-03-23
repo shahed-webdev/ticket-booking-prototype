@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/bookingpanel.tsx","./src/components/navbar.tsx","./src/components/seatmap.tsx","./src/data/events.ts","./src/data/seatmap.ts","./src/pages/confirmationpage.tsx","./src/pages/eventdetailpage.tsx","./src/pages/eventlistpage.tsx","./src/store/bookingstore.ts","./src/types/index.ts"],"version":"5.9.3"}
